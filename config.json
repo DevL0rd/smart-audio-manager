@@ -24,12 +24,6 @@
             "icon": "audio-card",
             "is_sink": true
         },
-        "Easy Effects Source": {
-            "type": "generic",
-            "priority": 0,
-            "icon": "audio-card",
-            "is_sink": false
-        },
         "ROG DELTA II (2.4GHz) Mono": {
             "type": "special_rog",
             "priority": 100,
@@ -48,12 +42,6 @@
             "icon": "audio-headset",
             "is_sink": true
         },
-        "Dummy Output": {
-            "type": "generic",
-            "priority": 0,
-            "icon": "audio-card",
-            "is_sink": true
-        },
         "WiVRn": {
             "type": "generic",
             "priority": 101,
@@ -65,6 +53,48 @@
             "priority": 101,
             "icon": "audio-card",
             "is_sink": false
+        },
+        "RVC Virtual Microphone": {
+            "type": "generic",
+            "priority": 50,
+            "icon": "audio-card",
+            "is_sink": false
+        },
+        "Dummy Output": {
+            "type": "generic",
+            "priority": 50,
+            "icon": "audio-card",
+            "is_sink": true
+        },
+        "AD103 High Definition Audio Controller Digital Stereo (HDMI 2)": {
+            "type": "generic",
+            "priority": 50,
+            "icon": "audio-card",
+            "is_sink": true
+        },
+        "sink-sunshine-stereo": {
+            "type": "generic",
+            "priority": 50,
+            "icon": "audio-card",
+            "is_sink": true
+        },
+        "sink-sunshine-surround51": {
+            "type": "generic",
+            "priority": 50,
+            "icon": "audio-card",
+            "is_sink": true
+        },
+        "sink-sunshine-surround71": {
+            "type": "generic",
+            "priority": 50,
+            "icon": "audio-card",
+            "is_sink": true
+        },
+        "AD103 High Definition Audio Controller Digital Stereo (HDMI) [Odyssey G95SC]": {
+            "type": "generic",
+            "priority": 50,
+            "icon": "audio-card",
+            "is_sink": true
         }
     }
 }
