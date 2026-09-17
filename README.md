@@ -58,3 +58,7 @@ if c_info["type"] == "special_myheadset":
 
 ### 4. Tag the Config
 Finally, open your `config.json` and change the `"type"` of your headset's audio sink to `"special_myheadset"` so the daemon knows to apply your custom rules.
+
+## License
+
+Released under the [MIT License](LICENSE).
